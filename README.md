@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Paulin+%F0%9F%91%8B;Trainee+statistician+%40+ENSAI+%2F+Insee;Statistics+%C2%B7+Machine+learning+%C2%B7+Cybersecurity" alt="Hi, I'm Paulin — trainee statistician" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Paulin+%F0%9F%91%8B;Civil+servant+statistician+%40+ENSAI+%2F+Insee;Statistics+%C2%B7+Machine+learning+%C2%B7+Cybersecurity" alt="Hi, I'm Paulin — civil servant statistician" />
 
 </div>
 
 ```
 > summary(paulin)
 
-  school      : ENSAI · trainee statistician at Insee
+  school      : ENSAI · civil servant statistician at Insee
   focus       : statistics, machine learning, cybersecurity
   looking_for : 6–8 week internship in data science / AI, starting 15 June 2027
   languages   : French (native), English (C1)
