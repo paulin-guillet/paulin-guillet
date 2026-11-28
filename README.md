@@ -23,6 +23,14 @@ A Sybil censorship attack simulated on a 5,000-node Kademlia peer-to-peer networ
 
 <a href="https://github.com/paulin-guillet/Defense-Reseau-Kademlia"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paulin-guillet/Defense-Reseau-Kademlia/main/docs/figures/taux-reussite-sombre.png"><img src="https://raw.githubusercontent.com/paulin-guillet/Defense-Reseau-Kademlia/main/docs/figures/taux-reussite-clair.png" alt="Success rate of the defence by number of Sybil nodes: above 98 % up to 75 Sybils, 92 % at 100, 49 % at 200" width="640"></picture></a>
 
+**[European AI Championship — Paris](https://github.com/no0e/European_ai_championship)** — *24 hours of AI security* · 🏅 8th place<br>
+Three AI security challenges tackled in 24 h by a team of 4: locating invisible watermarks in images (0.787 mean IoU), testing whether two language models are the same (0.85, MCC-based) and machine unlearning (0.470). My main part: watermark localisation, with a detector trained on synthetic data.<br>
+`Python` `AI security` `team of 4`
+
+**Night Shift — ENSAI hackathon** — *🥈 2nd / 21 teams*<br>
+24-hour hackathon with a team of 4. I hosted the team's open-source LLM (Ollama on Kaggle).<br>
+`LLM` `Ollama` `Kaggle` `team of 4`
+
 <a href="https://jefe.casa"><img src="https://jefe.casa/illus/suricate-coucou.svg" alt="Jefe mascot" width="70" align="right" /></a>
 
 **[Jefe](https://jefe.casa)** — *Duolingo for your kitchen* · 🏅 4th / 11<br>
@@ -42,5 +50,3 @@ A video game designed and built in Python in 4 days with a small team, splitting
 #### Reach me
 
 [LinkedIn](https://www.linkedin.com/in/paulin-guillet-43178a213/)
-
-<sub>Next up: the European AI Championship (Paris stage) — stay tuned.</sub>
