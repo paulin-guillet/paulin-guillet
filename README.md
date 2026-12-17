@@ -27,13 +27,13 @@ A Sybil censorship attack simulated on a 5,000-node Kademlia peer-to-peer networ
 Three AI security challenges tackled in 24 h by a team of 4: locating invisible watermarks in images (0.787 mean IoU), testing whether two language models are the same (0.85, MCC-based) and machine unlearning (0.470). My main part: watermark localisation, with a detector trained on synthetic data.<br>
 `Python` `AI security` `team of 4`
 
-**Lumy — Night Shift, ENSAI hackathon** — *one chat for every service of a school* · 🥈 2nd / 21 teams<br>
-An AI agent built in 24 h by a team of 4: it answers course questions from your own Moodle courses, checks your grades, files a travel order and spins up a coding environment on Onyxia. My part: the agent's actions (travel order, Onyxia) and hosting the team's open-source LLM (Ollama on Kaggle).<br>
+**[Lumy](https://lumy.help)** — *one chat for every service of a school* · 🥈 2nd / 21 teams at Night Shift, the ENSAI hackathon<br>
+An AI agent I co-founded, born in 24 h with a team of 4: it answers course questions from your own Moodle courses, checks your grades, files a travel order and spins up a coding environment on Onyxia. My part: the agent's actions (travel order, Onyxia) and hosting the team's open-source LLM (Ollama on Kaggle).<br>
 `AI agents` `LLM` `Ollama` `team of 4`
 
 <a href="https://jefe.casa"><img src="https://jefe.casa/illus/suricate-coucou.svg" alt="Jefe mascot" width="70" align="right" /></a>
 
-**[Jefe](https://jefe.casa)** — *Duolingo for your kitchen* · 🏅 4th / 11<br>
+**[Jefe](https://jefe.casa)** — *Duolingo for your kitchen* · 🏅 Top 5 / 11<br>
 Gamified iOS cooking app shipped as a working MVP in 48 h by a team of 4 at the Apple × MWM × Command+F × Unaite Build Challenge: daily challenges, photo proof, streaks, a social feed where likes turn into XP, and hands-free steps through Siri. Now being polished for the App Store.<br>
 `Swift` `SwiftUI` `App Intents` `team of 4`
 
