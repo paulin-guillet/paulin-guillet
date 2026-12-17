@@ -27,9 +27,9 @@ A Sybil censorship attack simulated on a 5,000-node Kademlia peer-to-peer networ
 Three AI security challenges tackled in 24 h by a team of 4: locating invisible watermarks in images (0.787 mean IoU), testing whether two language models are the same (0.85, MCC-based) and machine unlearning (0.470). My main part: watermark localisation, with a detector trained on synthetic data.<br>
 `Python` `AI security` `team of 4`
 
-**Night Shift — ENSAI hackathon** — *🥈 2nd / 21 teams*<br>
-24-hour hackathon with a team of 4. I hosted the team's open-source LLM (Ollama on Kaggle).<br>
-`LLM` `Ollama` `Kaggle` `team of 4`
+**Lumy — Night Shift, ENSAI hackathon** — *one chat for every service of a school* · 🥈 2nd / 21 teams<br>
+An AI agent built in 24 h by a team of 4: it answers course questions from your own Moodle courses, checks your grades, files a travel order and spins up a coding environment on Onyxia. My part: the agent's actions (travel order, Onyxia) and hosting the team's open-source LLM (Ollama on Kaggle).<br>
+`AI agents` `LLM` `Ollama` `team of 4`
 
 <a href="https://jefe.casa"><img src="https://jefe.casa/illus/suricate-coucou.svg" alt="Jefe mascot" width="70" align="right" /></a>
 
